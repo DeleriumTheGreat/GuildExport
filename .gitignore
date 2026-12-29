@@ -1,0 +1,12 @@
+# Local guild data, saved variables and backups
+Exports/
+History/
+logs/
+*.log
+*.csv
+*.xlsx
+SavedVariables.lua
+SavedVariables.luau
+Roster-*.json
+*.bak
+*.zip
